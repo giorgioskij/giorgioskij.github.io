@@ -61,15 +61,15 @@ content:
     content:
       - layout: center-left
         title: Under blind review.
-        link:
+        link: https://arxiv.org/abs/2606.00635
         description: |
-          *Distortion Controls Rate: How VAEs Shape Latent Geometry*
+          *How Neural Losses Shape VAE Latents*
 
           **G. Strano**, L. Cerovaz, M. Mancusi, T. Mencattini, E. Rodolà.
 
       - layout: center-left
         title: ICML 2026.
-        link:
+        link: https://arxiv.org/abs/2605.03929
         description: |
           *PHALAR: Phasors for Learned Musical Audio Representations*
 
